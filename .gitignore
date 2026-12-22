@@ -1,0 +1,8 @@
+# Participant data never belongs here
+*.RData
+*.rda
+*.Rda
+*.dta
+*.csv
+*.sav
+.Rhistory
